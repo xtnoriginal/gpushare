@@ -3,3 +3,7 @@ state.json
 state.json.tmp
 *credentials*.json
 __pycache__/
+# agent credentials (host secret tokens) when named after the host, e.g. -credentials harare.json
+harare.json
+rig*.json
+.DS_Store
