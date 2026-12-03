@@ -1,0 +1,5 @@
+bin/
+state.json
+state.json.tmp
+*credentials*.json
+__pycache__/
